@@ -5,6 +5,29 @@
 [![Platform: Google Colab](https://img.shields.io/badge/Environment-Google%20Colab-orange.svg)](https://colab.research.google.com/)
 [![Code Style: Black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
 
+
+## Supplementary Statistical Research in R
+
+DiaVigil includes an R statistical analysis companion that
+extends the original Python research through:
+
+- Calibration intercept and slope estimation.
+- Subgroup error analysis and patient-cluster bootstrapping.
+- Simulation-based sample-size analysis using pmsims.
+- Monte Carlo studies of subgroup FNR and calibration precision.
+
+The R bootstrap reproduced the observed 2.81-percentage-point
+recall difference (95% CI: 1.54–4.11 percentage points).
+
+Under a separate synthetic logistic-regression scenario,
+pmsims estimated a minimum development sample size of
+1,393 observations. This is not a sample-size requirement
+for DiaVigil's actual CatBoost model.
+
+**[Explore the R Statistical Analysis Companion](r_analysis/README.md)**
+
+**[Read the Supplementary Statistical Findings](r_analysis/STATISTICAL_FINDINGS.md)**
+
 - DiaVigil investigates the use of machine learning to estimate hospital readmission risk and examine related decision-support methods using historical hospital encounter data. The project includes clinical feature engineering, probability calibration, decision-threshold selection, subgroup error analysis, resource-allocation simulation, and an experimental AI-agent workflow for generating structured care recommendations and checking them against predefined criteria.
 
 - The project focuses on evaluating predictive performance, examining trade-offs between missed readmissions and false-positive predictions, assessing subgroup differences, and documenting the methods and limitations of the analysis. Saved research artifacts and consistency checks support verification of the reported results.
