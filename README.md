@@ -74,19 +74,34 @@ DiaVigil is organized into modular Jupyter notebooks covering cohort constructio
 ```text
 notebooks/
 ├── 01_diavigil_cohort_filtering_and_group_split.ipynb
-│   └── Cohort construction, target definition, and patient-level data splitting
+│   └── Cohort construction, target definition, and patient-disjoint data splitting
+│
 ├── 02_diavigil_clinical_feature_engineering_pipeline.ipynb
 │   └── Clinical feature engineering and transformation pipeline
+│
 ├── 03_diavigil_nested_cv_and_probability_calibration.ipynb
-│   └── Model training, cross-validation, probability calibration, and threshold selection
+│   └── CatBoost training, patient-grouped internal validation,
+│       isotonic probability calibration, and threshold selection
+│
 ├── 04_diavigil_algorithmic_fairness_and_subgroup_audit.ipynb
-│   └── Holdout evaluation and subgroup error analysis
+│   └── Original-model holdout evaluation and demographic subgroup error analysis
+│
 ├── 05_diavigil_agentic_triage_and_faithfulness_critic.ipynb
-│   └── Structured recommendation generation and critic-based auditing
+│   └── Deterministic multi-agent recommendation synthesis,
+│       TreeSHAP explanations, and rule-based grounding verification
+│
 ├── 06_diavigil_dynamic_resource_allocation_simulation.ipynb
-│   └── Monte Carlo simulation and capacity-constrained resource allocation
-└── 00_DiaVigil_Reproducibility_Audit.ipynb
-    └── Artifact integrity and reproducibility checks
+│   └── Monte Carlo intervention simulation and hypothetical
+│       capacity-constrained nursing-resource allocation
+│
+├── 00_DiaVigil_Reproducibility_Audit.ipynb
+│   └── Revised-model evaluation, paired patient-cluster bootstrap,
+│       artifact integrity checks, and saved-prediction verification
+│
+└── DiaVigil_R_Statistical_Analysis.ipynb
+    └── Supplementary R calibration and subgroup analysis,
+        patient-cluster bootstrapping, pmsims sample-size simulation,
+        and Monte Carlo subgroup precision studies
 ```
 
 ### Execution and Reproducibility
