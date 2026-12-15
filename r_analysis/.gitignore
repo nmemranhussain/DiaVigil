@@ -1,0 +1,12 @@
+
+
+# Local encounter-level data and temporary outputs
+data/
+outputs/
+__pycache__/
+*.pyc
+*.joblib
+*.parquet
+*.rds
+# Recreated environment report (retain the original captured session summary)
+R_ENVIRONMENT_REPRODUCED.txt
