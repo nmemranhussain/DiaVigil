@@ -203,7 +203,7 @@ Execute analytical Notebooks 01–06 in numerical order. After their required ar
 
 `notebooks/03_diavigil_nested_cv_and_probability_calibration.ipynb`
 
-- Trains the original CatBoost classification model using patient-grouped cross-validation, applies isotonic probability calibration, and selects a decision threshold under the specified error-cost assumptions. The notebook saves the original model and calibration artifacts used in subsequent evaluation and comparison.
+- Trains the original CatBoost classification model using a patient-grouped internal training/validation split, applies isotonic probability calibration, and selects a decision threshold under the specified error-cost assumptions. The notebook saves the original model and calibration artifacts used in subsequent evaluation and comparison.
 
 - The revised modeling procedure is documented separately in Notebook 00, Steps 23A–23C, which use distinct patient-grouped training, calibration, and threshold-selection partitions.
 
@@ -624,7 +624,7 @@ These costs are hypothetical modeling assumptions rather than empirically establ
 
 ### 6. Holdout Evaluation
 
-The selected modeling workflow is evaluated on the untouched holdout cohort of 19,875 encounters. The holdout cohort is not used to fit the model or select the operating threshold.
+The original and revised modeling workflows were evaluated on the same reserved holdout cohort of 19,875 encounters. The holdout data were not directly used for model fitting, probability calibration, or decision-threshold selection. However, the original model's holdout results had been examined before the revised workflow was developed.
 
 The evaluation includes:
 
@@ -638,6 +638,7 @@ The baseline and revised models are evaluated on the same holdout cohort to faci
 
 These comparisons describe performance on the available holdout cohort. They do not establish that the revised model is universally preferable or that either model will generalize to other hospitals, more recent patient populations, or prospective clinical workflows.
 
+Because the original holdout results informed subsequent workflow development, the comparison between the original and revised models should be interpreted as a retrospective evaluation rather than a new independent validation.
 ### 7. Resource-Allocation Simulation
 
 DiaVigil includes a Monte Carlo simulation to examine how hypothetical intervention effectiveness and available nursing hours may affect resource allocation among encounters identified as high risk.
