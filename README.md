@@ -37,6 +37,8 @@ for DiaVigil's actual CatBoost model.
 
 **[Read the Supplementary Statistical Findings](r_analysis/STATISTICAL_FINDINGS.md)**
 
+**[Open the R Statistical Analysis Notebook in Google Colab](https://colab.research.google.com/github/nmemranhussain/DiaVigil/blob/main/notebooks/DiaVigil_R_Statistical_Analysis.ipynb)**
+
 ---
 ## Abstract
 
