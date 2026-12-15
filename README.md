@@ -1,9 +1,13 @@
 # Project DiaVigil: A Machine Learning Research Project on Hospital Readmission Risk Prediction
 
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+[![R 4.6.2](https://img.shields.io/badge/R-4.6.2-276DC3.svg)](https://www.r-project.org/)
+[![pmsims 1.1.1](https://img.shields.io/badge/pmsims-1.1.1-008080.svg)](https://docs.pmsims.com/)
 [![Platform: Google Colab](https://img.shields.io/badge/Environment-Google%20Colab-orange.svg)](https://colab.research.google.com/)
 [![Code Style: Black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
+
 
 - DiaVigil investigates the use of machine learning to estimate hospital readmission risk and examine related decision-support methods using historical hospital encounter data. The project includes clinical feature engineering, probability calibration, decision-threshold selection, subgroup error analysis, resource-allocation simulation, and an experimental AI-agent workflow for generating structured care recommendations and checking them against predefined criteria.
 
